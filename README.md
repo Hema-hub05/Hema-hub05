@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Hema 👋
+# Hi , I'm Hema 👋
 
 ### 🎓 Final Year B.Tech IT Student | Aspiring Data Scientist
 
@@ -35,7 +35,7 @@
 
 ### 📌 Featured Project
 
-#### 🧾 [Resume Screening System](https://github.com/Hema-hub05/resume-screening-system)
+#### 🧾 [Resume Screening System](https://github.com/Hema-hub05/SmartResume-AI)
 An ML-based system that automatically screens and ranks resumes based on job requirements, using NLP techniques to match candidate profiles with job descriptions.
 
 **Tech used:** Python, Machine Learning, NLP
