@@ -71,14 +71,14 @@ A web-based competition platform where two-member teams register and solve timed
 <details>
 <summary>🗄️ AI and Data Science Certification  - ITT Indore</summary>
 
-![AI & DS Certification](DS AND AI Certificate.jpg)
+![AI & DS Certification](DS%20AND%20AI%20Certificate.jpg)
 
 </details>
 
 <details>
 <summary>🗄️ Generative AI Certification  - ITT Indore</sumemary>
 
-![GenAI Certification](GenAI Certificate.pdf)
+![GenAI Certification](GenAI%20Certificate.pdf)
 
 </details>
 
