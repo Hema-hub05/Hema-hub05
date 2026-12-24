@@ -40,6 +40,11 @@ An ML-based system that automatically screens and ranks resumes based on job req
 
 **Tech used:** Python, Machine Learning, NLP
 
+#### 🧾 [BugWar](https://github.com/Hema-hub05/bugwar)
+A web-based competition platform where two-member teams register and solve timed debugging challenges across three rounds, with automatic server-side scoring and an admin dashboard to manage questions, teams and rankings.
+**Tech used:** JavaScript, Node.js, Express.js, MongoDB, HTML, CSS, JWT Authentication
+
+
 ---
 
 ### 📊 GitHub Stats
@@ -60,6 +65,20 @@ An ML-based system that automatically screens and ranks resumes based on job req
 <summary>🗄️ Microsoft SQL Certification Training - Intellipaat</summary>
 
 ![SQL Certification](SQL-certification.png)
+
+</details>
+
+<details>
+<summary>🗄️ AI and Data Science Certification  - ITT Indore</summary>
+
+![AI & DS Certification](DS AND AI Certificate.jpg)
+
+</details>
+
+<details>
+<summary>🗄️ Generative AI Certification  - ITT Indore</sumemary>
+
+![GenAI Certification](GenAI Certificate.pdf)
 
 </details>
 
