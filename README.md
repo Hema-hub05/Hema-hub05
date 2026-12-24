@@ -10,14 +10,15 @@
 
 ### 🚀 About Me
 
-- 🔭 Recently built a **Resume Screening System** using Python & ML
-- 🌱 Currently deepening my skills in **Data Science, AI & Machine Learning**
-- 💡 Passionate about turning raw data into meaningful insights
-- 🛠️ Skilled in **Python, Excel, Power BI, and SQL**
-- 👯 Looking to collaborate on data science & ML projects
-- 💬 Ask me about **Python, Machine Learning, Data Analysis, or Power BI**
+- 👩‍💻 Passionate about **Data Science, Data Analytics, and Artificial Intelligence**
+- 📊 Interested in transforming raw data into meaningful insights and solving real-world problems.
+- 🛠️ Skilled in **Python, SQL, Excel, Power BI, Pandas, NumPy, and Machine Learning**.
+- 🤖 Experienced in developing data-driven projects using Python, ML, and NLP.
+- 🌱 Always eager to learn new technologies and improve my technical skills.
+- 👯 Open to collaborating on **Data Science, Data Analytics, and AI/ML projects**.
+- 💬 Feel free to connect with me about **Python, SQL, Data Analysis, Power BI, and Machine Learning**.
 - 📫 Reach me at: **hemamohanasundram2709@gmail.com**
-- ⚡ Fun fact: I love finding patterns hidden in data!
+- ⚡ Fun fact: I enjoy discovering patterns in data and turning them into useful insights!
 
 ---
 
