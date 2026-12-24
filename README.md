@@ -42,8 +42,13 @@ An ML-based system that automatically screens and ranks resumes based on job req
 
 #### 🧾 [BugWar](https://github.com/Hema-hub05/bugwar)
 A web-based competition platform where two-member teams register and solve timed debugging challenges across three rounds, with automatic server-side scoring and an admin dashboard to manage questions, teams and rankings.
+
 **Tech used:** JavaScript, Node.js, Express.js, MongoDB, HTML, CSS, JWT Authentication
 
+#### 🧾 [Customer Churn Prediction](https://github.com/Hema-hub05/Customer-Churn-Prediction)
+An ML-based system that predicts which telecom customers are likely to cancel, ranks them by churn risk (Low, Medium or High), and shows the patterns behind churn in an interactive dashboard so retention teams can act early.
+
+**Tech used:** Python, Machine Learning (scikit-learn), Pandas, SQL, Streamlit, Power BI
 
 ---
 
